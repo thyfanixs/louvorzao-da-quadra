@@ -1,25 +1,25 @@
-# Post 3 — Lembranças do Louvorzão 2026
+# Post 3 — Lembranças 2026: "Você estava lá?"
 
 Carrossel 4:5, identidade da camisa 2027 (preto + creme, tipografia retrô).
-Cards: capa (lembranças do Louvorzão 2026) · teve louvor · teve adoração · teve alegria · obrigado, Capim Branco + 10.04.2027.
-Fotos do evento de 11.04.2026 em P&B com uma foto em cor por card (as fotos não ficam no repositório, que é público).
+Ideia: em vez de agradecer de novo (isso já foi o Post 1), chamar a galera pra se achar nas fotos e marcar os amigos.
+Cards: capa "Você estava lá?" com tira de fotos · Cantou junto? · Dançou? · Levantou as mãos? · Em 2027 tem mais (10.04.2027).
+As fotos não ficam no repositório, que é público.
 
-## 1. Emotiva
-> Tem noite que a gente não esquece. 🤍
-> Em 11 de abril de 2026 a quadra do Barbosa virou lugar de louvor, de adoração e de muita alegria.
-> Obrigado a cada um que veio, cantou, serviu e orou com a gente.
+## 1. Pra marcar (recomendada)
+> Você estava lá? 👀📸
+> Procura você nas fotos do Louvorzão 2026 e marca quem estava do seu lado!
+> Cantou, dançou, levantou as mãos... a quadra do Barbosa inteira foi lugar de louvor.
 >
-> E em 2027 tem mais: **10.04.2027 · Praticantes da Palavra**. 🙌
-> Salva esse post e marca quem estava lá com você.
+> E em 2027 tem mais: 10.04.2027 · Praticantes da Palavra. 🙌
 
 ## 2. Curta
-> Lembranças do Louvorzão 2026. 📸
-> Teve louvor, teve adoração, teve alegria.
-> Em 2027 tem mais: 10.04 na Quadra do Barbosa. Entrada gratuita.
+> Se achou? Marca! 📸
+> Lembranças do Louvorzão 2026.
+> Próximo encontro: 10.04.2027, Quadra do Barbosa. Entrada gratuita.
 
-## 3. Pergunta (pra gerar comentários)
-> Qual foi o momento do Louvorzão 2026 que marcou você? 👇
+## 3. Pergunta
+> Qual foi o seu momento favorito do Louvorzão 2026? 👇
 > Conta aqui e marca quem estava junto.
-> A próxima já tem data: **10.04.2027**, Quadra do Barbosa, Capim Branco/MG. 🗓️
+> 🗓️ 10.04.2027 · Quadra do Barbosa, Capim Branco/MG
 
 **Hashtags:** #LouvorzaoDaQuadra #Louvorzao2026 #PraticantesDaPalavra #CapimBranco #Era2027

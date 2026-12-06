@@ -136,7 +136,7 @@
       "w": 1080,
       "h": 1350,
       "page": "lembranca",
-      "title": "1 · Capa — lembranças"
+      "title": "1 · Capa — você estava lá?"
     },
     "Lembranca2.dc.html": {
       "x": 1160,
@@ -144,7 +144,7 @@
       "w": 1080,
       "h": 1350,
       "page": "lembranca",
-      "title": "2 · Teve louvor"
+      "title": "2 · Cantou junto?"
     },
     "Lembranca3.dc.html": {
       "x": 2320,
@@ -152,7 +152,7 @@
       "w": 1080,
       "h": 1350,
       "page": "lembranca",
-      "title": "3 · Teve adoração"
+      "title": "3 · Dançou?"
     },
     "Lembranca4.dc.html": {
       "x": 3480,
@@ -160,7 +160,7 @@
       "w": 1080,
       "h": 1350,
       "page": "lembranca",
-      "title": "4 · Teve alegria"
+      "title": "4 · Levantou as mãos?"
     },
     "Lembranca5.dc.html": {
       "x": 4640,
@@ -168,7 +168,7 @@
       "w": 1080,
       "h": 1350,
       "page": "lembranca",
-      "title": "5 · Obrigado + 2027"
+      "title": "5 · Em 2027 tem mais"
     }
   },
   "createdOnFiles": {
@@ -212,7 +212,7 @@
       "kind": "title1",
       "maxW": 5720,
       "page": "lembranca",
-      "text": "Post 3 — Lembranças do Louvorzão 2026 (identidade da camisa)",
+      "text": "Post 3 — Lembranças 2026: Você estava lá? (identidade da camisa)",
       "w": 240,
       "x": 0,
       "y": -300
@@ -252,7 +252,7 @@
     },
     {
       "id": "lembranca",
-      "name": "Post 3 · Lembranças 2026"
+      "name": "Post 3 · Você estava lá?"
     },
     {
       "id": "savedate",
