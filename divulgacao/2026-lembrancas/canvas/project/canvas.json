@@ -1,0 +1,263 @@
+{
+  "v": 3,
+  "attachments": {},
+  "boards": {
+    "Card2.dc.html": {
+      "h": 1350,
+      "page": "era",
+      "title": "2 · Foi louvor",
+      "w": 1080,
+      "x": 1160,
+      "y": 0
+    },
+    "Card3.dc.html": {
+      "h": 1350,
+      "page": "era",
+      "title": "3 · Não acabou aqui",
+      "w": 1080,
+      "x": 2320,
+      "y": 0
+    },
+    "Card4.dc.html": {
+      "h": 1350,
+      "page": "era",
+      "title": "4 · Era 2027 — Praticantes da Palavra",
+      "w": 1080,
+      "x": 3480,
+      "y": 0
+    },
+    "Card5.dc.html": {
+      "h": 1350,
+      "page": "era",
+      "title": "5 · Salve a data",
+      "w": 1080,
+      "x": 4640,
+      "y": 0
+    },
+    "Imagens.dc.html": {
+      "h": 4200,
+      "page": "era",
+      "title": "Banco de imagens",
+      "w": 2400,
+      "x": 0,
+      "y": 1470
+    },
+    "Main.dc.html": {
+      "h": 1350,
+      "page": "era",
+      "title": "1 · Fim da Era 2026",
+      "w": 1080,
+      "x": 0,
+      "y": 0
+    },
+    "Versiculo1.dc.html": {
+      "h": 1350,
+      "page": "versiculo",
+      "title": "1 · Capa",
+      "w": 1080,
+      "x": 0,
+      "y": 0
+    },
+    "Versiculo2.dc.html": {
+      "h": 1350,
+      "page": "versiculo",
+      "title": "2 · Tiago 1:22",
+      "w": 1080,
+      "x": 1160,
+      "y": 0
+    },
+    "Versiculo3.dc.html": {
+      "h": 1350,
+      "page": "versiculo",
+      "title": "3 · Ouvir e praticar",
+      "w": 1080,
+      "x": 2320,
+      "y": 0
+    },
+    "Versiculo4.dc.html": {
+      "h": 1350,
+      "page": "versiculo",
+      "title": "4 · O espelho",
+      "w": 1080,
+      "x": 3499,
+      "y": 0
+    },
+    "Versiculo5.dc.html": {
+      "h": 1350,
+      "page": "versiculo",
+      "title": "5 · Bem-aventurado",
+      "w": 1080,
+      "x": 4640,
+      "y": 0
+    },
+    "SaveDate1.dc.html": {
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 1350,
+      "page": "savedate",
+      "title": "1 · Capa — salve a data"
+    },
+    "SaveDate2.dc.html": {
+      "x": 1160,
+      "y": 0,
+      "w": 1080,
+      "h": 1350,
+      "page": "savedate",
+      "title": "2 · Anota aí"
+    },
+    "SaveDate3.dc.html": {
+      "x": 2320,
+      "y": 0,
+      "w": 1080,
+      "h": 1350,
+      "page": "savedate",
+      "title": "3 · Ouvir e praticar"
+    },
+    "SaveDate4.dc.html": {
+      "x": 3480,
+      "y": 0,
+      "w": 1080,
+      "h": 1350,
+      "page": "savedate",
+      "title": "4 · O que te espera"
+    },
+    "SaveDate5.dc.html": {
+      "x": 4640,
+      "y": 0,
+      "w": 1080,
+      "h": 1350,
+      "page": "savedate",
+      "title": "5 · Fechamento"
+    },
+    "Lembranca1.dc.html": {
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 1350,
+      "page": "lembranca",
+      "title": "1 · Capa — lembranças"
+    },
+    "Lembranca2.dc.html": {
+      "x": 1160,
+      "y": 0,
+      "w": 1080,
+      "h": 1350,
+      "page": "lembranca",
+      "title": "2 · Teve louvor"
+    },
+    "Lembranca3.dc.html": {
+      "x": 2320,
+      "y": 0,
+      "w": 1080,
+      "h": 1350,
+      "page": "lembranca",
+      "title": "3 · Teve adoração"
+    },
+    "Lembranca4.dc.html": {
+      "x": 3480,
+      "y": 0,
+      "w": 1080,
+      "h": 1350,
+      "page": "lembranca",
+      "title": "4 · Teve alegria"
+    },
+    "Lembranca5.dc.html": {
+      "x": 4640,
+      "y": 0,
+      "w": 1080,
+      "h": 1350,
+      "page": "lembranca",
+      "title": "5 · Obrigado + 2027"
+    }
+  },
+  "createdOnFiles": {
+    "at": "2026-11-16T13:45:00Z",
+    "v": 1
+  },
+  "designSystems": [],
+  "launch": {
+    "view": "canvas",
+    "page": "lembranca"
+  },
+  "notes": {
+    "titulo": {
+      "kind": "title1",
+      "maxW": 5720,
+      "page": "era",
+      "text": "Carrossel Instagram 4:5 — Encerrando a Era 2026, começando a Era 2027",
+      "w": 240,
+      "x": 0,
+      "y": -300
+    },
+    "tituloVersiculo": {
+      "kind": "title1",
+      "maxW": 5720,
+      "page": "versiculo",
+      "text": "Post 2 — Nosso versículo base: Tiago 1:22",
+      "w": 240,
+      "x": 0,
+      "y": -300
+    },
+    "tituloSaveDate": {
+      "kind": "title1",
+      "maxW": 5720,
+      "page": "savedate",
+      "text": "Extra — Salve a data: 10.04.2027 (identidade da camisa)",
+      "w": 240,
+      "x": 0,
+      "y": -300
+    },
+    "tituloLembranca": {
+      "kind": "title1",
+      "maxW": 5720,
+      "page": "lembranca",
+      "text": "Post 3 — Lembranças do Louvorzão 2026 (identidade da camisa)",
+      "w": 240,
+      "x": 0,
+      "y": -300
+    }
+  },
+  "order": [
+    "Main.dc.html",
+    "Card2.dc.html",
+    "Card3.dc.html",
+    "Card4.dc.html",
+    "Card5.dc.html",
+    "Imagens.dc.html",
+    "Versiculo1.dc.html",
+    "Versiculo2.dc.html",
+    "Versiculo3.dc.html",
+    "Versiculo4.dc.html",
+    "Versiculo5.dc.html",
+    "SaveDate1.dc.html",
+    "SaveDate2.dc.html",
+    "SaveDate3.dc.html",
+    "SaveDate4.dc.html",
+    "SaveDate5.dc.html",
+    "Lembranca1.dc.html",
+    "Lembranca2.dc.html",
+    "Lembranca3.dc.html",
+    "Lembranca4.dc.html",
+    "Lembranca5.dc.html"
+  ],
+  "pages": [
+    {
+      "id": "era",
+      "name": "Post 1 · Era 2026 → 2027"
+    },
+    {
+      "id": "versiculo",
+      "name": "Post 2 · Versículo base"
+    },
+    {
+      "id": "lembranca",
+      "name": "Post 3 · Lembranças 2026"
+    },
+    {
+      "id": "savedate",
+      "name": "Extra · Salve a data"
+    }
+  ],
+  "title": "Louvorzão 2027 — Carrossel Era 2026 → Era 2027"
+}

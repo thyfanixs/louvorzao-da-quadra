@@ -1,4 +1,4 @@
-# Post 3 — Salve a data (10.04.2027)
+# Extra — Salve a data (10.04.2027)
 
 Primeiro post na identidade da camisa 2027: fundo preto, tipografia creme retrô, bíblia em traço à mão.
 Carrossel 4:5 com 5 cards: capa (10.04) · anota aí (quando/onde/quanto) · ouvir e praticar (Tiago 1:22) · o que te espera · fechamento.
